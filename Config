@@ -1,5 +1,5 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "min_version": "1.0.1",
 
   "relay": "91.216.217.119:24700",
@@ -11,12 +11,12 @@
 
   "site": "https://usplayer.ir",
 
-  "download": "https://github.com/Pytholearn/UsPlayer/releases/download/v1.0.16/UsPlayer-win64.zip",
-  "sha256": "57b2348f637b4271b1cc114dace95ca557cf4b2367617f1db6fec462566d962d",
+  "download": "https://github.com/Pytholearn/UsPlayer/releases/download/v1.0.17/UsPlayer-win64.zip",
+  "sha256": "aad2a92d53f1e8dce2f2f41951cbeb17e461363da53c2f3d9d9a537c768a54a4",
   "notes": "",
   "account_pin": "0c86c1147a4ee7f3ca6da1606c915ca5e602c5f247ed38b0c12e82e3950f5801",
   "notice": "",
   "notice_until": "",
 
-  "updated": "2026-12-13"
+  "updated": "2026-12-30"
 }
